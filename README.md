@@ -1,7 +1,5 @@
 # Sample rank and rent starter (Eleventy)
 
-1. Upload this folder to a new GitHub repository.
-2. On Netlify: Add new site > Import from Git > pick the repository. Build command `npm run build`, publish directory `_site` (already set in netlify.toml).
-3. Edit `src/_data/site.js` for your name, phone, WhatsApp and domain.
-4. Add pages as `.md` files in `src/` (copy `src/areas/kilimani.md`).
-5. Update the domain in `src/robots.txt` too, then submit `/sitemap.xml` in Google Search Console.
+Netlify runs `npm run build` and publishes `_site`, as configured in `netlify.toml`.
+
+Eleventy reads source files from `src/`. Edit `src/index.html` to update the homepage, or add more HTML or Markdown pages under `src/`. Keep the source files in version control; `_site/` is generated and should not be committed.
